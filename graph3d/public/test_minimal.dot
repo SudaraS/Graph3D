@@ -1,0 +1,16 @@
+graph G {
+    graph [rankdir="LR"];
+
+    subgraph cluster_zone0 {
+        label="Dynamic Infection Zone";
+        style=filled;
+        color=lightblue;
+        fontsize=16;
+        zone0_node0 [label="Node_0\nInfection: 81%", color=red, style=filled];
+        zone0_node1 [label="Node_1\nInfection: 98%", color=orange, style=filled];
+        zone0_node2 [label="Node_2\nInfection: 24%", color=white, style=filled];
+        zone0_node3 [label="Node_3\nInfection: 71%", color=red, style=filled];
+        zone0_node4 [label="Node_4\nInfection: 23%", color=magenta, style=filled];
+        zone0_node0 -- zone0_node1 -- zone0_node2 -- zone0_node3 -- zone0_node4;
+    }
+}
